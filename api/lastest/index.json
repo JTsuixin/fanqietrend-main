@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-02",
-  "prev_date": "2026-12-01",
+  "date": "2026-12-03",
+  "prev_date": "2026-12-02",
   "types": [
     {
       "type": "all",
       "url": "api/lastest/all.json",
       "category_count": 37,
-      "book_count": 739
+      "book_count": 679
     },
     {
       "type": "古风世情",
       "url": "api/lastest/%E5%8F%A4%E9%A3%8E%E4%B8%96%E6%83%85.json",
-      "book_count": 20
+      "book_count": 19
     },
     {
       "type": "科幻末世",
@@ -56,7 +56,7 @@
     {
       "type": "悬疑脑洞",
       "url": "api/lastest/%E6%82%AC%E7%96%91%E8%84%91%E6%B4%9E.json",
-      "book_count": 20
+      "book_count": 10
     },
     {
       "type": "古言脑洞",
@@ -86,7 +86,7 @@
     {
       "type": "职场婚恋",
       "url": "api/lastest/%E8%81%8C%E5%9C%BA%E5%A9%9A%E6%81%8B.json",
-      "book_count": 20
+      "book_count": 0
     },
     {
       "type": "豪门总裁",
@@ -126,7 +126,7 @@
     {
       "type": "男频·都市高武",
       "url": "api/lastest/%E7%94%B7%E9%A2%91_%E9%83%BD%E5%B8%82%E9%AB%98%E6%AD%A6.json",
-      "book_count": 20
+      "book_count": 10
     },
     {
       "type": "男频·历史古代",
@@ -136,7 +136,7 @@
     {
       "type": "男频·战神赘婿",
       "url": "api/lastest/%E7%94%B7%E9%A2%91_%E6%88%98%E7%A5%9E%E8%B5%98%E5%A9%BF.json",
-      "book_count": 19
+      "book_count": 20
     },
     {
       "type": "男频·都市种田",
@@ -181,7 +181,7 @@
     {
       "type": "男频·游戏体育",
       "url": "api/lastest/%E7%94%B7%E9%A2%91_%E6%B8%B8%E6%88%8F%E4%BD%93%E8%82%B2.json",
-      "book_count": 20
+      "book_count": 0
     },
     {
       "type": "男频·动漫衍生",
